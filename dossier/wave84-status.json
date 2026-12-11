@@ -1,0 +1,9 @@
+{
+  "job": "TISSUE-CARDIOPULMONARY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The alveolar-sac reference shows type I and type II pneumocyte regions and the pulmonary capillary septal barrier as a staged teaching specimen.",
+  "openScope": "Measured gas exchange, tissue mechanics and multi-donor validation remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave65\\tissue-alveolar-barrier-r2"
+}

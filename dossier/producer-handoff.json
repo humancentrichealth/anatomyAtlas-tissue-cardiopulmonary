@@ -1,0 +1,1222 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "TISSUE-CARDIOPULMONARY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2",
+  "producer": "w65-p1-alveolar-capillary",
+  "candidateRun": "canonical",
+  "scope": "Producer engineering verification pending independent anatomical review",
+  "geometryAttempt": "attempt-b",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.hmc",
+    "sha256": "de423314c6a7b813780087423f539157189fa02b33898ffb06b5095ffe11c594",
+    "bytes": 8944668
+  },
+  "candidateMember": "outputs/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.10d",
+  "reopenMatch": true,
+  "meshTriangleCount": 21312,
+  "sections": {
+    "coronal-alveolar-sac": {
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "scope": "air",
+      "roster": "coronal-alveolar-sac",
+      "registration": {
+        "air": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0011426019232380498,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                0.01002702,
+                -0.02146651
+              ],
+              [
+                0.04700497,
+                0.02549153
+              ]
+            ],
+            "vertices": 171
+          },
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00101181692736495,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                -0.04425687,
+                -0.02564446
+              ],
+              [
+                -0.01040517,
+                0.01813745
+              ]
+            ],
+            "vertices": 181
+          }
+        ],
+        "blood": []
+      },
+      "area": 0.002154418850603,
+      "angleDegrees": 0.0,
+      "offsetM": -0.0,
+      "label": "Coronal alveolar sac",
+      "reason": "Prescribed coronal z = 0. The airspace contours are isolated.",
+      "pass": true,
+      "wallTriangles": 13240,
+      "lumenTriangles": 4078,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#alveolar-gas-exchange-airspace-lumen"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/air-section-source.10d",
+        "sha256": "a71cca4353d4c5920bdb73b9f4b487ea7ff30195c8be23b8428487aaf2147d39",
+        "bytes": 555712
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/coronal-alveolar-sac.json",
+        "sha256": "fae211d137edc3ea07540e41dcafa8122237c12b40954b0f9f2044eb31b329f9",
+        "bytes": 1247
+      }
+    },
+    "axial-blood-air-barrier-offset": {
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.028
+      ],
+      "scope": "blood",
+      "roster": "axial-blood-air-barrier",
+      "registration": {
+        "air": [],
+        "blood": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.00054107432816925,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.02502008,
+                -0.03095916
+              ],
+              [
+                0.02405128,
+                -0.01679948
+              ]
+            ],
+            "vertices": 192
+          }
+        ]
+      },
+      "area": 0.00054107432816925,
+      "angleDegrees": 0.0,
+      "offsetM": -0.028,
+      "label": "Axial blood\u2013air barrier, inferior offset",
+      "reason": "Rule 9a. The prescribed axial level crosses both spaces. A 28 mm inferior teaching-coordinate offset shows the inferior septal capillary junction with air contours absent.",
+      "pass": true,
+      "wallTriangles": 7848,
+      "lumenTriangles": 950,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#septal-pulmonary-capillary-blood-lumen"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/blood-section-source.10d",
+        "sha256": "eeaccae34ccd90a5d705d7538fecfc1591e479272d7c1bc47c5dd20880b25557",
+        "bytes": 438208
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/axial-blood-air-barrier-offset.json",
+        "sha256": "1c84e4bccb76843a1f6b03d5740b22cace47c76610e0dede059725fbb5717995",
+        "bytes": 1245
+      }
+    },
+    "sagittal-septal-capillary-oblique": {
+      "plane": [
+        0.6726727939963124,
+        0.0,
+        -0.7399400733959437,
+        -0.03296096690581931
+      ],
+      "scope": "blood",
+      "roster": "sagittal-septal-capillary",
+      "registration": {
+        "air": [],
+        "blood": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0008317162213255847,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                0.01535662,
+                -0.03034312
+              ],
+              [
+                0.03059493,
+                0.03131287
+              ]
+            ],
+            "vertices": 204
+          }
+        ]
+      },
+      "area": 0.0008317162213255847,
+      "angleDegrees": 47.72631099390627,
+      "offsetM": 0.03296096690581931,
+      "label": "Sagittal septal capillary, posterior oblique",
+      "reason": "Rule 9a. The prescribed midline crosses both pores and capillary junctions. Tilted about the superior axis, the selected plane isolates the posterior capillary rail and part of its junction.",
+      "pass": true,
+      "wallTriangles": 5134,
+      "lumenTriangles": 1040,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#interalveolar-septal-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:tissue:adult-reference:adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier:r2#septal-pulmonary-capillary-blood-lumen"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/blood-section-source.10d",
+        "sha256": "eeaccae34ccd90a5d705d7538fecfc1591e479272d7c1bc47c5dd20880b25557",
+        "bytes": 438208
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/sagittal-septal-capillary-oblique.json",
+        "sha256": "79df82512a7cc76ea7f6ab883e6798a36db4e0257397895f10f631e0171903e2",
+        "bytes": 1273
+      }
+    }
+  },
+  "observations": [
+    "Native two-alveolus tissue model with two through-septum pores, registered two-rail vascular loop, and independent type I / type II and diffusion interface histology.",
+    "Full geometry has zero reported proper nonadjacent crossings with coordinate-welded closure and balanced edges.",
+    "Both signed resolutions preserve two distinct internal positive regions, two individually patent Kohn pore routes, both capillary junctions, and negative septal tissue bridges with 14-edge renderer adjacency.",
+    "Exact axial and sagittal mixed-compartment tissue controls retained as native dissection geometries without lumen picks. The alternative planes isolate an actual blood region.",
+    "The selected axial cut y = \u221228 mm lies 1 mm inferior to the local vascular split and has one blood-only perimeter in both mesh and 48\u00b3 native decoder (541.092 mesh and 532.722 field teaching mm\u00b2, 950 triangles). A superseded \u221227 mm control at the split seam merged two mesh loops during field interpolation and is archived.",
+    "The left/right air tips close locally at X \u221245.600/+47.600 mm; the inferior/superior capillary sampling boundaries close at Y \u221239.600/+41.600 mm. Exact axial tissue intercept clearances are 9.514 and 11.608 mm in the enlarged specimen.",
+    "Viewed all three native primary PNGs: front shows the two-lobe contour and central groove; side shows the lobulated envelope; three-quarter shows the asymmetric septal ridges with some surface faceting. The registered dissections expose the distinct air, blood and pore rims; the closed outer renders alone do not reveal those structures.",
+    "Microscopic inset geometry is authored at micrometre scale and has a separate 10,000\u00d7 display copy. Source-bound teaching plate carries scale and measured thickness.",
+    "Prior attempt A was rejected and retained after the full native mesh crossing screen."
+  ],
+  "openScope": [
+    "Adult local alveolar teaching block in an assumed lung-parenchymal frame. No donor, sex, disease, perfusion, inflation-pressure or population-average claim.",
+    "Two neighbouring local chambers communicate through two discrete anatomical pore analogues. The chamber tips and vascular junction terminal sampling limits are intentionally closed at the bounds of this specimen. The alveolar duct and additional acini lie outside the block.",
+    "A 200\u00d7 base teaching enlargement registers the alveolar geometry. Pores, capillary lumen and wall are further enlarged to survive the pinned signed field; measured teaching coordinates must never be used for human physiology or morphometry.",
+    "The two-rail anastomotic loop illustrates a local element of the septal microvascular mesh. A branching whole-lung network, vessel filling, endothelial permeability, lining surfactant and flow dynamics are outside this scope.",
+    "Open pore patency means modeled gas-space connectivity. Surfactant or lining material may bridge openings in vivo. The specimen does not establish physiological collateral ventilation.",
+    "The true-coordinate histology inset is an independent illustrative 0.60 \u00b5m thin-side diffusion stack. Its three layer thicknesses are model assumptions. The epithelial surface includes Type II dome relief at a corner, and Type I spreads over the thin gas-exchange region.",
+    "SKL2 is a declarative alveolar compliance anchor registration. Tissue constitutive parameters and respiratory timing are unspecified."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/ontology/biomedical/FMA/fma.q42",
+      "sha256": "8079aa91db8d48176ad6e5f08c445c236343020463ccc77d0160b6309d4967e6"
+    },
+    {
+      "path": "C:/github/ontology/biomedical/uberon/uberon.q42",
+      "sha256": "bad192b68fc8db8ee60a1a11b287985118f1c21b5ca1a1e15f2b29a015679435"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/cut-selection.json",
+      "sha256": "6e7e9d3462686f3ccdb0fc0a16e4a127fb09c42d3fe1ef3b653ddfc0ce7ab15b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/field-receipt.json",
+      "sha256": "61f9c47d1d1bacd0dfd2a40c464e873c04ebd167bdfe625369377ac965ffd76a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/candidate-plane-receipt.json",
+      "sha256": "2a66c31809bdadea5c1eeb9985d37309887fe99365eecacc0650d15031ae5084"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/export/air-probe.10d",
+      "sha256": "25ae04699d1a420d23fc2d83940379fd21bd49ab1e1219c690df229071751b11"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/export/blood-probe.10d",
+      "sha256": "d4ab1cef60513c678f829dc463d9126bf5dabe4efad7804d7e34f8bcb374676b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/export/wall-probe.10d",
+      "sha256": "175b83a8edaed4a7b2abef37cca62f4c53bfe120327361e18c4c08d13d0c5710"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/geometry-receipt.json",
+      "sha256": "45b5ff389d460746796f2727d23d7068775221ba453500ac410d0c97624510ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air/front-view-assumed.png",
+      "sha256": "4d383c9447ea701456409e6381dcef4bb939342c91a7a74ddf555a63125185bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air/index.html",
+      "sha256": "7ac729a9a29cc265cb911754a47e5b63cc1231edc0130210057ee7acea63d995"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air/review-receipt.json",
+      "sha256": "8997252596261307a988d2ecb52ff0de01fc1dc82beb66209ae19c161e0d3660"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air/side-view-assumed.png",
+      "sha256": "37d59bead839a49e8ac413467efbd526dc065a18c76c70d761c645c208bc529f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air/three-quarter-view-assumed.png",
+      "sha256": "2b691ad04e7aa2f414a15d5a2ebbb400be355698f1d9a6b0a4ba758e32ae2e66"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-air.log",
+      "sha256": "00c241f27da229211fe1e0c9b150a017df951de7b3abf9f017141773d9ad3541"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood/front-view-assumed.png",
+      "sha256": "d66093ad21a15cb4e8b86a4f72b80d9a85b7580665ccdaeefa3db863b0007b19"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood/index.html",
+      "sha256": "f9e5834f9e8eae821cb8e82a096c68a38543b114517e0b6ba1a7fa4f747cf9e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood/review-receipt.json",
+      "sha256": "16cd1d1d6b3f2ef6aadb73af5228ebdf6eb64bd88f32edcba7db6dd43f47b24b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood/side-view-assumed.png",
+      "sha256": "4fdd03a0eead18586539d430f365ed9b087c9e00fb39b5a6b59ca634d2e2735a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood/three-quarter-view-assumed.png",
+      "sha256": "3710d6cef1b4357b36849ec9d83bd0ce21880e74416a47c9cf2c7f9f230576c3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-blood.log",
+      "sha256": "e47b700b02a73ab25c529a3edeb33c1520e2601687865d5424096f46bd95e0e8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall/front-view-assumed.png",
+      "sha256": "f3d98cc2455f823ed23bade44e27bb09c2fa89403951a8e97a11fd0a6bae7ae9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall/index.html",
+      "sha256": "8a612d6d90dbbd60be4373278de99c26dd4e04b2f68a5919a58cc706d7d0133d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall/review-receipt.json",
+      "sha256": "ee5eb032f8ecef4cd9df2e737e046d6c2004cb275e9d00cc733a65e22b7452dd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall/side-view-assumed.png",
+      "sha256": "d607f8652d2e1781feb9425c13180e047b9cba0ee0b44ffa61e35c3204948cb8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall/three-quarter-view-assumed.png",
+      "sha256": "20103da474fa824c50d6efd235952b13ad0f95a568eaa5b4f640c635b305524d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/preview-wall.log",
+      "sha256": "7ff3d9deaaf27fa86d4de32b0cb81cabe52e867868e22f830679b6146b64cb04"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/produce.log",
+      "sha256": "bf0cfabe01e1c8943c0b65c4744c80cdb42ba7ca3edc9889b448d4a6226d1edb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/geometry/source.vibe",
+      "sha256": "c6c13be65b602cb48abcf2ebdf76f9204d48b1bbb035de773655ac4be350ea8c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/axial-barrier-control.10d",
+      "sha256": "fb435f0c4ccfe6331ba5a9d566cdcdbc057206c6d3a08b3cf0c01b868ba1cb9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/histology/diffusion-stack.10d",
+      "sha256": "acf7d275a53a743f494fda1a6166a67a1f2c3ca5321f2f31d8ebf5cc5a8a2305"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/histology/fused-basal-lamina.10d",
+      "sha256": "c79c05b631ae03b242d5e7f24b827dd63a36b4f2d1d1bb7341372491cdf2b86b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/histology/pulmonary-endothelium.10d",
+      "sha256": "c703bfd6d389d918c3fc5d7aa0746e527f1cca8d41704422d83eca09a65548f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/histology/type-i-pneumocyte.10d",
+      "sha256": "273f87591852f3231d460af09c0db8ac0c46c33b34445d7912c98d126ec3da52"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/histology/type-ii-pneumocyte.10d",
+      "sha256": "4a8e69793f4e7eeae2ed400eb7fd65d82ba84dd35a8059ef88ac037f4d31d33e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/export/sagittal-septal-control.10d",
+      "sha256": "c241ca99936071c1ee7fec4ef363fcf5b2c6f23f36f0f25f91dedf26607f34ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control/front-view-assumed.png",
+      "sha256": "bc8f4f359f3a1e029c9b18334be6ae1e8f0ab4d2bb95c5bcde28e0b209bd615a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control/index.html",
+      "sha256": "dff0c303e8e064d14e5e416c84fc6eec3ebacbc095bac580ded2e98927d173d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control/review-receipt.json",
+      "sha256": "a0fcf5251e2d94a40c05894911dc1bf5e4023519523dfdb99807b507aec17494"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control/side-view-assumed.png",
+      "sha256": "71ffbfd5a1e2d47b83173b85ed7d2c51c955bd347b3dcdf26e882c48b755a777"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control/three-quarter-view-assumed.png",
+      "sha256": "0b5ac6d177f82be7f28378c5fb589bfe3e74290d39fec8c27fd8f78c3a3daeea"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-axial-barrier-control.log",
+      "sha256": "a60aa25cc0f20e0b3f9bd54aa60939931cda862501d43c8e57917b2ade3db902"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack/front-view-assumed.png",
+      "sha256": "3b0e5cfbc7b80ac52396932656ff734c88d6a64424fab3ffb80254a7973c0efe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack/index.html",
+      "sha256": "e1c8b230665753c03c0e667ba8e99733a1cbcdc0169212a3f154af88448fa56d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack/review-receipt.json",
+      "sha256": "4891153181bf4806d87911f2fae6bb94b92f58c0b9c2825885ecad6214d15827"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack/side-view-assumed.png",
+      "sha256": "0ff4237e443b3faac727c83a2049488f3b3deaa4e79436d7908169b9f54349d4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack/three-quarter-view-assumed.png",
+      "sha256": "d90b43687a0f4fbe225804c504b11975add382c3412c5cae284fc06e29497091"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-diffusion-stack.log",
+      "sha256": "4f965daa29c6fca93c687ea051413a83de4ea38930a2e47d7ee25b124a194a5a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control/front-view-assumed.png",
+      "sha256": "1c82faafd37ab78d3484ba8160d058a91afc428365ba65af5fec984fc6697c23"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control/index.html",
+      "sha256": "fe9d9f6105aefcdb2eef98637149dbe228a89377ce9f8e762bb7fabbfd530f5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control/review-receipt.json",
+      "sha256": "e32f4ff38a0021993237a379a1d36eaccc309bbbdcf1db754463ce0f924bc0d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control/side-view-assumed.png",
+      "sha256": "e4f693833753bb45b0931cc9ac89440ca0d2509a9aa6d52a7f0d35d58c974cb0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control/three-quarter-view-assumed.png",
+      "sha256": "385595783b95221e79325a9c8bfa4eaa0600a14eb631c5b0eb8aed4d7d1a87ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/preview-sagittal-septal-control.log",
+      "sha256": "2e95c150e967d275893f9e1e785e90447075ea720c5cf25bb6133a73d761a44b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/produce.log",
+      "sha256": "44ad6e150f70f291a2e68ce10eea432322ae3435f8e1097550dc838b7266d8eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display/source.vibe",
+      "sha256": "c3cb4acc021422cfef6c87c8d660385a284cc2d4d86de24abfc75ecaa9a3a9b1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/axial-barrier-control.10d",
+      "sha256": "fb435f0c4ccfe6331ba5a9d566cdcdbc057206c6d3a08b3cf0c01b868ba1cb9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/histology/diffusion-stack.10d",
+      "sha256": "4060dbd66dd1c929fd0c1d2732bc86755f0b1c90c2cbbc9fe13408a7cf5f4b0c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/histology/fused-basal-lamina.10d",
+      "sha256": "e58188fd6531bd5ded4503b71548e95d92844ec2a1d429861e57b113ca78c059"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/histology/pulmonary-endothelium.10d",
+      "sha256": "e16b2e02194b08007278ecdd11c8cc62d14a646bc1f1448af60d6d8d7bf76a21"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/histology/type-i-pneumocyte.10d",
+      "sha256": "7c3021c4ced97d186e35bd18801d6780bdb22b0f273bd7e1a1559fa61017abe9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/histology/type-ii-pneumocyte.10d",
+      "sha256": "4a8e69793f4e7eeae2ed400eb7fd65d82ba84dd35a8059ef88ac037f4d31d33e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/export/sagittal-septal-control.10d",
+      "sha256": "c241ca99936071c1ee7fec4ef363fcf5b2c6f23f36f0f25f91dedf26607f34ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control/front-view-assumed.png",
+      "sha256": "bc8f4f359f3a1e029c9b18334be6ae1e8f0ab4d2bb95c5bcde28e0b209bd615a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control/index.html",
+      "sha256": "cd0ba6b1448408881a1883d7c6643f517ddc2ca5c57c980739360926da091b95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control/review-receipt.json",
+      "sha256": "10803504545c5b1771fdc7b443ca46bbc053fa16a2c7fb687835c9abd9e38e60"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control/side-view-assumed.png",
+      "sha256": "71ffbfd5a1e2d47b83173b85ed7d2c51c955bd347b3dcdf26e882c48b755a777"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control/three-quarter-view-assumed.png",
+      "sha256": "0b5ac6d177f82be7f28378c5fb589bfe3e74290d39fec8c27fd8f78c3a3daeea"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-axial-barrier-control.log",
+      "sha256": "1485717a51d1d7d50830fb58104f676e29e178acc4483985699aa144f284d8ca"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack/front-view-assumed.png",
+      "sha256": "8c58019f1da19b1bfe76f69248fe9e3003277774e10be09172fad22ab9cc80de"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack/index.html",
+      "sha256": "3aa321e72b25f4a4a350098b9f6c68915441b6ffcdff321f57c69388b8f56013"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack/review-receipt.json",
+      "sha256": "189a8718ca06ab42516ca72033d874e4a934089dab4771e35b16bac307721827"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack/side-view-assumed.png",
+      "sha256": "6ba1c4bcc947771156f4d0933f46b5a95effcb2b202180319bb448d1fc28502b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack/three-quarter-view-assumed.png",
+      "sha256": "5119c04f54951a55786d3c4cf8f7d507aa939afc65624469c0fe00e513667be2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-diffusion-stack.log",
+      "sha256": "785d06253e1d78a168687009ed7e378908f879b500e8e7c4bdf0c68ada2a74b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control/front-view-assumed.png",
+      "sha256": "1c82faafd37ab78d3484ba8160d058a91afc428365ba65af5fec984fc6697c23"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control/index.html",
+      "sha256": "afd94a45dd8a5494d88d68d05c7e24da58f0b455041cf501fcb774b34dc82fbd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control/review-receipt.json",
+      "sha256": "c32636c1482d4f575871625fa5cff08631da0e8a8251a48cacc52a9741bc42e4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control/side-view-assumed.png",
+      "sha256": "e4f693833753bb45b0931cc9ac89440ca0d2509a9aa6d52a7f0d35d58c974cb0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control/three-quarter-view-assumed.png",
+      "sha256": "385595783b95221e79325a9c8bfa4eaa0600a14eb631c5b0eb8aed4d7d1a87ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/preview-sagittal-septal-control.log",
+      "sha256": "f9f5c727eb829a0bcaa419683d7fc392a267e4a126df0625f936845aac7bf8e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/produce.log",
+      "sha256": "52ccb38f1e79bb714984e6713c50df2bfc59dfde04f4639ca0605f047603b305"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/histology-display-b/source.vibe",
+      "sha256": "5999507040e49ebba4e43d02a97506d40752e91a43aad9398c971fdfecbd2639"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors/export/sections/axial-blood-air-barrier-offset.json",
+      "sha256": "aff0658c663b96b689cefad29af84cfd96d02c5fe14ae7d6cf0cab854d5927e7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors/export/sections/coronal-alveolar-sac.json",
+      "sha256": "fae211d137edc3ea07540e41dcafa8122237c12b40954b0f9f2044eb31b329f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors/export/sections/sagittal-septal-capillary-oblique.json",
+      "sha256": "79df82512a7cc76ea7f6ab883e6798a36db4e0257397895f10f631e0171903e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors/produce.log",
+      "sha256": "2aa86b9e7ad8913a5d6650ef751100775943af04957b868ff0d6c8013917e5ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors/source.vibe",
+      "sha256": "4114562f169a07596b356b1e7a9f529390230a429279001f88e2f4b34f05f48d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors-b/export/sections/axial-blood-air-barrier-offset.json",
+      "sha256": "1c84e4bccb76843a1f6b03d5740b22cace47c76610e0dede059725fbb5717995"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors-b/export/sections/coronal-alveolar-sac.json",
+      "sha256": "fae211d137edc3ea07540e41dcafa8122237c12b40954b0f9f2044eb31b329f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors-b/export/sections/sagittal-septal-capillary-oblique.json",
+      "sha256": "79df82512a7cc76ea7f6ab883e6798a36db4e0257397895f10f631e0171903e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors-b/produce.log",
+      "sha256": "d14a1dd9620d8e32f276226dcfd3516c6819b5ee7b92a4a0927c5e03f94c31a5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-descriptors-b/source.vibe",
+      "sha256": "91e0bd2a96e03d803785eb0ec0917990ede4ce2880dc98d23ff4365834a686f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.10d",
+      "sha256": "c495c7c2c2bcbdcae5da79276bb2e9bbe0805e02a2fa9cac8286758eaea82320"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.sdfb",
+      "sha256": "4d3a7ecd1f79b988fadf2f00de8918a10d241f6da33bf7c404928e15328313d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/export/air-section-source.10d",
+      "sha256": "a71cca4353d4c5920bdb73b9f4b487ea7ff30195c8be23b8428487aaf2147d39"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/export/air.sdfb",
+      "sha256": "4d3a7ecd1f79b988fadf2f00de8918a10d241f6da33bf7c404928e15328313d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/produce.log",
+      "sha256": "e3596267ea32f590392bd3e426d609f769f5d0575a7352bc0533370ffd9ec575"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/air/source.vibe",
+      "sha256": "077f95d51e2baedcd8931e49d23968bfd59d5eff4d02411c13d6d091de32239e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/blood/export/blood-section-source.10d",
+      "sha256": "eeaccae34ccd90a5d705d7538fecfc1591e479272d7c1bc47c5dd20880b25557"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/blood/export/blood.sdfb",
+      "sha256": "52d784e68f5df9e1f7cc7b3dbdc6b6a22a914370809c211c13bf638ebe001e5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/blood/produce.log",
+      "sha256": "92a11ea2499b71af128a80c1c1c3c498bc2b82000a87875d470d3c47ce597bfe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/native-fields/blood/source.vibe",
+      "sha256": "ad476a39e9942dcdd270ac29ba34a38337d07e815112a5e6f8b80e7c65910771"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/axial-barrier-control.10d",
+      "sha256": "fb435f0c4ccfe6331ba5a9d566cdcdbc057206c6d3a08b3cf0c01b868ba1cb9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/histology/diffusion-stack.10d",
+      "sha256": "1f788a2232a45d61570037c3d243608cc6e6a3d459ab9a3064d58d29f8a3a817"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/histology/fused-basal-lamina.10d",
+      "sha256": "1db64c66fe6550ca28f9e40da035766cb79c03dfdfd5f8dababc506aa72fed16"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/histology/pulmonary-endothelium.10d",
+      "sha256": "17aad1f50a2128e57fab4d804a387ad8ca44646737cfe6f9ae0f8d0449ad40b6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/histology/type-i-pneumocyte.10d",
+      "sha256": "ec9aab22deac1e4a072edd0c86a6f9cfca9fb13c9671deb34939dd9dec9468ed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/histology/type-ii-pneumocyte.10d",
+      "sha256": "557d7b75a188322f06c7d7f1932edc5a5d79b0edd8e6d1d35cd2bc4e8567e2bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/export/sagittal-septal-control.10d",
+      "sha256": "c241ca99936071c1ee7fec4ef363fcf5b2c6f23f36f0f25f91dedf26607f34ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control/front-view-assumed.png",
+      "sha256": "bc8f4f359f3a1e029c9b18334be6ae1e8f0ab4d2bb95c5bcde28e0b209bd615a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control/index.html",
+      "sha256": "98b0032ae72154a579b9e6450b050c3e5d19f8f5521d6970fb3c185d1189043b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control/review-receipt.json",
+      "sha256": "65bd7a8b4580532683d7eff59df3fac6df8e506ae948bdcea0f798f6ca0acbb3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control/side-view-assumed.png",
+      "sha256": "71ffbfd5a1e2d47b83173b85ed7d2c51c955bd347b3dcdf26e882c48b755a777"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control/three-quarter-view-assumed.png",
+      "sha256": "0b5ac6d177f82be7f28378c5fb589bfe3e74290d39fec8c27fd8f78c3a3daeea"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-axial-barrier-control.log",
+      "sha256": "9250c89007550df41c40702173530459207ba8d43f8792be0d319e4d9e07c72b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack/front-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack/index.html",
+      "sha256": "443b5b361f472ac5a09716b2703191540f79545696746877a7ae841c576e9eaa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack/review-receipt.json",
+      "sha256": "32f5e8e1b0990dfb1b03e83ce877680be89b17c9e205f3615aee337d60d99b70"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack/side-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack/three-quarter-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-diffusion-stack.log",
+      "sha256": "d2e76c09eb30ed51c89626f909a737924be6084fa204a19e8281520c0bba3543"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control/front-view-assumed.png",
+      "sha256": "1c82faafd37ab78d3484ba8160d058a91afc428365ba65af5fec984fc6697c23"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control/index.html",
+      "sha256": "feb19f32a54389b5cd6de446b9364cd46d20165f69427f999dd397758730737a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control/review-receipt.json",
+      "sha256": "68e0920e57f780dcf1e1d3d66dec5846d984a90340afee9a31619f2edf94bd0f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control/side-view-assumed.png",
+      "sha256": "e4f693833753bb45b0931cc9ac89440ca0d2509a9aa6d52a7f0d35d58c974cb0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control/three-quarter-view-assumed.png",
+      "sha256": "385595783b95221e79325a9c8bfa4eaa0600a14eb631c5b0eb8aed4d7d1a87ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/preview-sagittal-septal-control.log",
+      "sha256": "c2e3580addfc9a1d4145ee9543b2b2d9f2bd300524bb01e315c7e30a9ecff6b4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/produce.log",
+      "sha256": "cca031e13199d1c4959cdd13776e74da19027e930140c059fa9819f4710f75a2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection/source.vibe",
+      "sha256": "f4e1fef3d0c38d2ac7e839db1a451b9d3529c0b7a3444c9697cc5234c51571e8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/axial-barrier-control.10d",
+      "sha256": "fb435f0c4ccfe6331ba5a9d566cdcdbc057206c6d3a08b3cf0c01b868ba1cb9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/histology/diffusion-stack.10d",
+      "sha256": "7d631ea9ef855a19def90d2f00d514b0ea2fd25516774610b942cf4191ec91f3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/histology/fused-basal-lamina.10d",
+      "sha256": "e448899cf6bc90a685da4b689ad4cd2920311049bdea85a2be4a75e58759c1a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/histology/pulmonary-endothelium.10d",
+      "sha256": "fb6d4c7a5eb845f462384117a8a179c705bec4d406a26cfcd780957658b1cb9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/histology/type-i-pneumocyte.10d",
+      "sha256": "3ca1f15a469fc5b4736fdae35b7ed64becff40e4fb13f7cc4f065fd5c4e1aadd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/histology/type-ii-pneumocyte.10d",
+      "sha256": "557d7b75a188322f06c7d7f1932edc5a5d79b0edd8e6d1d35cd2bc4e8567e2bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/export/sagittal-septal-control.10d",
+      "sha256": "c241ca99936071c1ee7fec4ef363fcf5b2c6f23f36f0f25f91dedf26607f34ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control/front-view-assumed.png",
+      "sha256": "bc8f4f359f3a1e029c9b18334be6ae1e8f0ab4d2bb95c5bcde28e0b209bd615a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control/index.html",
+      "sha256": "7bc96e40264b2541270ce279aa2d2efaf7e5159a0c13584f81d762bb3b66240b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control/review-receipt.json",
+      "sha256": "967495e0b76294ebd92cea5d08ede9e6ebf35a0dac9c1d5c2e0680c8180f9f9b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control/side-view-assumed.png",
+      "sha256": "71ffbfd5a1e2d47b83173b85ed7d2c51c955bd347b3dcdf26e882c48b755a777"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control/three-quarter-view-assumed.png",
+      "sha256": "0b5ac6d177f82be7f28378c5fb589bfe3e74290d39fec8c27fd8f78c3a3daeea"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-axial-barrier-control.log",
+      "sha256": "4820efa168925aab49c370d50c1813d9a936ac4bb1170ebe3bef4d65f2d613c1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack/front-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack/index.html",
+      "sha256": "3ad8f27f043c4211b49dd1e562772ca94176702bd0f50b7f1f5282ed657066f0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack/review-receipt.json",
+      "sha256": "a5b7ad1ced8a4972576c699692c219f124089d89eaf387baaeba7dac17e8d243"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack/side-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack/three-quarter-view-assumed.png",
+      "sha256": "40d2c370da9d72f6c0a63a7d4533f0b06d30be0e25833a19648d6e4e69350ff7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-diffusion-stack.log",
+      "sha256": "a6e78fc5a4f861ef74b61479ac412337e534442aa3fa96646ec6b7889b1872bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control/front-view-assumed.png",
+      "sha256": "1c82faafd37ab78d3484ba8160d058a91afc428365ba65af5fec984fc6697c23"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control/index.html",
+      "sha256": "f12b959f1b893dc66d5465450952a7e6d36060c32286a5b75ddb94c6b16c131c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control/review-receipt.json",
+      "sha256": "7ccd7daaef88f3b318429c0a21be76ca57e594029ad02f16b15d756982874bc0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control/side-view-assumed.png",
+      "sha256": "e4f693833753bb45b0931cc9ac89440ca0d2509a9aa6d52a7f0d35d58c974cb0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control/three-quarter-view-assumed.png",
+      "sha256": "385595783b95221e79325a9c8bfa4eaa0600a14eb631c5b0eb8aed4d7d1a87ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/preview-sagittal-septal-control.log",
+      "sha256": "009319801852e9672274082ed42f59a9f702fbb76a44635cb33caf2bd0589969"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/produce.log",
+      "sha256": "f1de4a09c232fe68157bbd454e46ceaaddeef5fa591b490dbbf5ce67b337e71b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/registered-dissection-b/source.vibe",
+      "sha256": "2679e685e62f5dacbab856a5803dabbfd063e960f444d720ec6ecede834e85da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/signed-air.json",
+      "sha256": "fd71a22194e4bd0ec99fcc14cb174b4d41e95821bddf47553d9c12318a79be76"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/attempt-b/signed-blood.json",
+      "sha256": "ea6609477dcce23e2573c97730a1474ad39ececa7b86eaf2126b17278e906a65"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/author.py",
+      "sha256": "9e62fcbccec07b0c5ec71002c74671e1971860ce09072deaaaeda32d75bcc34f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.hmc",
+      "sha256": "de423314c6a7b813780087423f539157189fa02b33898ffb06b5095ffe11c594"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.n3",
+      "sha256": "c742fda0a198834edcf4c9a1316d2edd2f92e807b94ae8141c06df6907d3b527"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.q42",
+      "sha256": "8c5509ce27d57dd6a750a819d3eba3c42d7fdd0a8f2d0e1a26e5bb4708df771e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/authorship.n3",
+      "sha256": "220403a93dd0d476612e8463ae8fbb1ecc0cc065b82805b53d143f901aef08bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/bundle-member-verification.json",
+      "sha256": "edc344017582aceccb5e77bec0a6c5a567ccaab93aadac5e74cbc2e55884326d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/cavity-iri-gate.json",
+      "sha256": "101c477d0222164c6c8e7b13922f04601e6fa6f9e54ba0416a71c54befe7aec4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/compile-adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.log",
+      "sha256": "7fb243e6b5ce1e2d4f9528118527e5c9a8e64ca1eb457a9941d3a0d5c1dbc610"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/compile-element.log",
+      "sha256": "e9685ecaf98507baea778f91b4f3a79d4bc56838b47141012854e98a5459b98c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/element.n3",
+      "sha256": "c742fda0a198834edcf4c9a1316d2edd2f92e807b94ae8141c06df6907d3b527"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/element.q42",
+      "sha256": "f5d026c5f26a4368def8c6b9f43bcb9d44d2bfdac1e05ce744ae4d63388c6b9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/element.shacl.ttl",
+      "sha256": "85599f874bb13518d37552a80eebb98e61ce1e17d9a31ba71d078a6b807fde0f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/element.shex",
+      "sha256": "5c675276345db8a7cddb28a07d28c0c5609209e4fb56d5387484f7f790626746"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.10d",
+      "sha256": "c495c7c2c2bcbdcae5da79276bb2e9bbe0805e02a2fa9cac8286758eaea82320"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.n3",
+      "sha256": "c742fda0a198834edcf4c9a1316d2edd2f92e807b94ae8141c06df6907d3b527"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.q42",
+      "sha256": "8c5509ce27d57dd6a750a819d3eba3c42d7fdd0a8f2d0e1a26e5bb4708df771e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.sdfb",
+      "sha256": "4d3a7ecd1f79b988fadf2f00de8918a10d241f6da33bf7c404928e15328313d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/air-section-source.10d",
+      "sha256": "a71cca4353d4c5920bdb73b9f4b487ea7ff30195c8be23b8428487aaf2147d39"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/air.sdfb",
+      "sha256": "4d3a7ecd1f79b988fadf2f00de8918a10d241f6da33bf7c404928e15328313d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authoring/air.vibe",
+      "sha256": "077f95d51e2baedcd8931e49d23968bfd59d5eff4d02411c13d6d091de32239e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authoring/blood.vibe",
+      "sha256": "ad476a39e9942dcdd270ac29ba34a38337d07e815112a5e6f8b80e7c65910771"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authoring/dissection.vibe",
+      "sha256": "2679e685e62f5dacbab856a5803dabbfd063e960f444d720ec6ecede834e85da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authoring/histology-display.vibe",
+      "sha256": "5999507040e49ebba4e43d02a97506d40752e91a43aad9398c971fdfecbd2639"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authoring/section-descriptors.vibe",
+      "sha256": "91e0bd2a96e03d803785eb0ec0917990ede4ce2880dc98d23ff4365834a686f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/authorship.n3",
+      "sha256": "220403a93dd0d476612e8463ae8fbb1ecc0cc065b82805b53d143f901aef08bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/blood-section-source.10d",
+      "sha256": "eeaccae34ccd90a5d705d7538fecfc1591e479272d7c1bc47c5dd20880b25557"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/blood.sdfb",
+      "sha256": "52d784e68f5df9e1f7cc7b3dbdc6b6a22a914370809c211c13bf638ebe001e5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/dissection/axial-barrier-control.10d",
+      "sha256": "fb435f0c4ccfe6331ba5a9d566cdcdbc057206c6d3a08b3cf0c01b868ba1cb9c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/dissection/sagittal-septal-control.10d",
+      "sha256": "c241ca99936071c1ee7fec4ef363fcf5b2c6f23f36f0f25f91dedf26607f34ab"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/element.n3",
+      "sha256": "c742fda0a198834edcf4c9a1316d2edd2f92e807b94ae8141c06df6907d3b527"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/element.q42",
+      "sha256": "f5d026c5f26a4368def8c6b9f43bcb9d44d2bfdac1e05ce744ae4d63388c6b9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/element.shacl.ttl",
+      "sha256": "85599f874bb13518d37552a80eebb98e61ce1e17d9a31ba71d078a6b807fde0f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/element.shex",
+      "sha256": "5c675276345db8a7cddb28a07d28c0c5609209e4fb56d5387484f7f790626746"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/diffusion-stack-display.10d",
+      "sha256": "4060dbd66dd1c929fd0c1d2732bc86755f0b1c90c2cbbc9fe13408a7cf5f4b0c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/diffusion-stack.10d",
+      "sha256": "7d631ea9ef855a19def90d2f00d514b0ea2fd25516774610b942cf4191ec91f3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/fused-basal-lamina.10d",
+      "sha256": "e448899cf6bc90a685da4b689ad4cd2920311049bdea85a2be4a75e58759c1a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/pulmonary-endothelium.10d",
+      "sha256": "fb6d4c7a5eb845f462384117a8a179c705bec4d406a26cfcd780957658b1cb9f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/type-i-pneumocyte.10d",
+      "sha256": "3ca1f15a469fc5b4736fdae35b7ed64becff40e4fb13f7cc4f065fd5c4e1aadd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology/type-ii-pneumocyte.10d",
+      "sha256": "557d7b75a188322f06c7d7f1932edc5a5d79b0edd8e6d1d35cd2bc4e8567e2bb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/histology-receipt.json",
+      "sha256": "2adc4da36db2885e52975325d4f37fd8d0492357f5f7005eeb2ad123ad4e78e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/identity.json",
+      "sha256": "9f59df3c0e6ab6fb29a9b7ef464816573f42d7d9f9366087d30d63dba3d4494a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "ea6ba10e0d5e8224adf3f8aa4ca3a4c101c214784a3fa1d9f212b480842de60e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "dcf40718e6af91e203498385c068b0e12e7e1f9e2339d08f85c92c1a79c49d0a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/rights/authorship.n3",
+      "sha256": "220403a93dd0d476612e8463ae8fbb1ecc0cc065b82805b53d143f901aef08bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/axial-blood-air-barrier-offset.json",
+      "sha256": "1c84e4bccb76843a1f6b03d5740b22cace47c76610e0dede059725fbb5717995"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/coronal-alveolar-sac.json",
+      "sha256": "fae211d137edc3ea07540e41dcafa8122237c12b40954b0f9f2044eb31b329f9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/sections/sagittal-septal-capillary-oblique.json",
+      "sha256": "79df82512a7cc76ea7f6ab883e6798a36db4e0257397895f10f631e0171903e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/septal-barrier-teaching-plate.svg",
+      "sha256": "2a1c1b358387db02a8b5eb775cb55030834c7e32e275f4485b3e52dd8e854932"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/export/species.md",
+      "sha256": "995efcd4ed437c693f90e963cd1bf5bc2949da415d1412b21a1ad1e128e31a8c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-14117-label.log",
+      "sha256": "bd9190d4a7d6baa355352eb7694be9e79667723657b237b4a313abf197d039a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-14121-label.log",
+      "sha256": "68776f2f13e95f3b467a74df338a19cc85fb9b1b7dfb87937ae878aee32bca09"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-264928-label.log",
+      "sha256": "6ee1fa454605801321f5014cc5909e8b2b3f28a70b4d44431de3e4dfd10d2ef4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-62500-label.log",
+      "sha256": "395d9575212de7ed18ef32fbf3c025287ac68af904f7255ebde6cfa1a7862828"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-62501-label.log",
+      "sha256": "6b06b01bb3a3f42c0dae4857f0ce8420b1ac2e466b4999c18b4587b1ef621067"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-7317-label.log",
+      "sha256": "7d6731670c1b2013900ba98838d55ed396b32bc36aebc4601af4d0c9dd1d7e2f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/fma-7318-label.log",
+      "sha256": "d2311a616bcf4f833c744b5aa60e55650de059486a7db9c3bcdb99d3b0445a6b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/histology-receipt.json",
+      "sha256": "2adc4da36db2885e52975325d4f37fd8d0492357f5f7005eeb2ad123ad4e78e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/identity.json",
+      "sha256": "9f59df3c0e6ab6fb29a9b7ef464816573f42d7d9f9366087d30d63dba3d4494a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/manifest.q42.yaml",
+      "sha256": "ea6ba10e0d5e8224adf3f8aa4ca3a4c101c214784a3fa1d9f212b480842de60e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/parameter-ledger.json",
+      "sha256": "63ead7f8326b7abcad048d4ec04e24b1f7f5af52943504750422e8ed3ec7875c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/partonomy-rules.n3",
+      "sha256": "dcf40718e6af91e203498385c068b0e12e7e1f9e2339d08f85c92c1a79c49d0a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "f3d98cc2455f823ed23bade44e27bb09c2fa89403951a8e97a11fd0a6bae7ae9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview/index.html",
+      "sha256": "786f9a2c5b624c3e595200aa0d695eb61506726e4f3d6e8b813914f73ddd9e65"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview/review-receipt.json",
+      "sha256": "5a0a4d730970bae7b42328613ab2d870919125fac7fc06e8ddd8dce30932745e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "d607f8652d2e1781feb9425c13180e047b9cba0ee0b44ffa61e35c3204948cb8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "20103da474fa824c50d6efd235952b13ad0f95a568eaa5b4f640c635b305524d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/preview.log",
+      "sha256": "e140e2cfad0fcd220ac8019813abd17aeb472e914a06723c7bb784d6f3aa9c84"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/produce.log",
+      "sha256": "2e431bcac9af51a52839927d611730a3ba3ae7fe6b7f885ce981abd96dff78a2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/reopen.log",
+      "sha256": "72b0a145133340d1b3f6e1eadc7f8a04459416f6be3f1d2dda6a6a231051c78d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/rights/authorship.n3",
+      "sha256": "220403a93dd0d476612e8463ae8fbb1ecc0cc065b82805b53d143f901aef08bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/semantic-parity.json",
+      "sha256": "3022677e583f9e0b14f429c93af8ce8082d0c95e735e471a8e8a7e2e7b50d38c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/septal-barrier-teaching-plate.svg",
+      "sha256": "2a1c1b358387db02a8b5eb775cb55030834c7e32e275f4485b3e52dd8e854932"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/source.vibe",
+      "sha256": "de9e65a07490c5a8706c51b1c5087cd5411482a0e030c4f006321fe81656163e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier-cavities.log",
+      "sha256": "899d93c719fdb1be97e0654070cc0bf53724f3af121fe894566be9f4b4f5e0e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier-controls.log",
+      "sha256": "7f56d149cfa2c0d9e23ee6be9ca71f732b713ce8ee84913872846af99124d55b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier-sections.log",
+      "sha256": "1d63c669f870868db76fde4c7603d511a0d02690c7cf139ee599ec0f4c0a7caa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier-triples.log",
+      "sha256": "d82ee6eb3b718b2afe7679b872b5b658e34ff3e8c0dbc5050b2ac74c1060c136"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-element-cavities.log",
+      "sha256": "ba86cdc6111efbbd042ccaf1122f6daaa1d301f65c8835c911fe0837b0fea526"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-element-controls.log",
+      "sha256": "f6cbca2d2abce9efa4080c9fb6a71a3f63c724ac5ddbc20a58d2c6de6fdb8574"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-element-sections.log",
+      "sha256": "cbf7cf59503d1dfa832de11e519e50e1479782172913e85aa20fb53729ad838a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/sparql-element-triples.log",
+      "sha256": "9bbf9c4a4c8291d338d0fb1932a817b337135a8f064b3381f91459ac8a674f6e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/species.md",
+      "sha256": "995efcd4ed437c693f90e963cd1bf5bc2949da415d1412b21a1ad1e128e31a8c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/strict/adult-alveolar-sac-type1-type2-pneumocytes-and-pulmonary-capillary-septal-barrier.hmc",
+      "sha256": "de423314c6a7b813780087423f539157189fa02b33898ffb06b5095ffe11c594"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/uberon-0002048-label.log",
+      "sha256": "76593f39e8901adc3fb37b96b7fe3327271242fbeaed6b7587367379e69e6db7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/uberon-0002169-label.log",
+      "sha256": "67a6f106cddacd54076eedd5e0dbf1667a7d389288f8755cc53715a6619028cb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/uberon-0002299-label.log",
+      "sha256": "b4f0abce4ff10a2b560c71ae3b39d8282ffc6c537f32b07c0775e620af3c533f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/validate.log",
+      "sha256": "0624297fd1ec4823d5f76fcc8dc77ddaecbdfcf00bb1561ba4e2fd83ef1179d9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/tissue-alveolar-barrier-r2/canonical/verify.log",
+      "sha256": "dda4c2f63b777f2ef09651e773a1a5257ffeca001142b93881245d3e27af2087"
+    }
+  ]
+}
